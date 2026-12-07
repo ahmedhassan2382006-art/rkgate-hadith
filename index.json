@@ -3,8 +3,8 @@
  "description": "مكتبة عربية: علوم السنة النبوية - نصوص UTF-8",
  "generated": "2026-12-07",
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
- "total_books": 2013,
- "total_bytes": 2197216947,
+ "total_books": 2064,
+ "total_bytes": 2232978816,
  "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 679,
@@ -12,8 +12,8 @@
  "sections": [
   {
    "name": "_",
-   "books": 604,
-   "bytes": 592252637,
+   "books": 615,
+   "bytes": 594922674,
    "files": [
     {
      "title": "0 1",
@@ -388,6 +388,18 @@
      "path": "_/009943-ryad-alsalhyn-mn-klam-syd-almrslyn-21062.txt"
     },
     {
+     "title": "01 اولين كتب حديث كے مناہج و اساليب",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 23596,
+     "bytes": 39274,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/01-awlyn-ktb-hdyth-k-mna-j-w-asalyb-34501.txt"
+    },
+    {
      "title": "010187_العودة_الى_اكتشاف_ثورتنا_خطاب_الرئيس_سوكارنو_فى_العيد_الرابع",
      "author": "دار القاهرة",
      "year": "1900",
@@ -602,6 +614,30 @@
      "section": "علوم السنة النبوية",
      "collection": "library-part1",
      "path": "_/019827-alrsala-almsttrfa-lbyan-mshhwr-ktb-alsna-almshrfa-21078.txt"
+    },
+    {
+     "title": "02 ڈاكٹر محمود غازى اور علم حديث",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 37633,
+     "bytes": 61807,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02-ak-r-mhmwd-ghaza-awr-alm-hdyth-36803.txt"
+    },
+    {
+     "title": "021 الابحار في ليل الشجن (شعر) محمد الفهد العيسى الكتاب العربي السعودي تهامة 198",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 81489,
+     "bytes": 138427,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/021-alabhar-fy-lyl-alshjn-shar-mhmd-alfhd-alaysa-alktab-alar-34432.txt"
     },
     {
      "title": "021217_سنن_الحافظ_ابى_عبد_الله_محمد_بن_يزيد_القزوينى_ابن_ماجة",
@@ -820,6 +856,18 @@
      "path": "_/023118-alnhaya-fa-ghryb-alhdyth-w-alathr-21087.txt"
     },
     {
+     "title": "02318",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2476,
+     "bytes": 4275,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02318-34245.txt"
+    },
+    {
      "title": "023337 - بلوغ المرام من ادلة الاحكام",
      "author": "ابن حجر العسقلاني، أحمد بن علي",
      "year": "1351",
@@ -842,6 +890,18 @@
      "section": "علوم السنة النبوية",
      "collection": "library-part1",
      "path": "_/024065-alnhaya-fa-ghryb-alhdyth-w-alathr-21089.txt"
+    },
+    {
+     "title": "02518",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2107,
+     "bytes": 3576,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02518-35515.txt"
     },
     {
      "title": "025876 - حروب محمد على",
@@ -878,6 +938,18 @@
      "section": "علوم السنة النبوية",
      "collection": "library-part1",
      "path": "_/026062-tbsyr-almntbh-bthryr-almshtbh-20886.txt"
+    },
+    {
+     "title": "02697",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 3669,
+     "bytes": 6411,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/02697-35517.txt"
     },
     {
      "title": "027733_القول_الحقيق_فى_رثاء_وتاريخ_الخديوى_محمد_باشا_توفيق",
@@ -1192,6 +1264,54 @@
      "path": "_/029901-alrsala-almsttrfa-lbyan-mshhwr-ktb-alsna-almshrfa-21106.txt"
     },
     {
+     "title": "03 62673",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1179138,
+     "bytes": 2077753,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03-62673-37005.txt"
+    },
+    {
+     "title": "0310027",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 213528,
+     "bytes": 325691,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/0310027-36961.txt"
+    },
+    {
+     "title": "03206 سنن أبي داود حديث 3206",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2595,
+     "bytes": 4452,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03206-snn-aby-dawd-hdyth-3206-36836.txt"
+    },
+    {
+     "title": "03332",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2807,
+     "bytes": 4961,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/03332-36838.txt"
+    },
+    {
      "title": "033439_اثار_الزعيم_سعد_زغلول_عهد_وزارة_الشعب",
      "author": "الحريرى، محمد ابراهيم",
      "year": "1927",
@@ -1370,6 +1490,18 @@
      "section": "علوم السنة النبوية",
      "collection": "library-part1",
      "path": "_/044806-adba-hlb-dhww-alathr-fa-alqrn-altasa-ashr-21120.txt"
+    },
+    {
+     "title": "04492",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2040,
+     "bytes": 3410,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "_/04492-38116.txt"
     },
     {
      "title": "045060 - قصة السوفييت مع مصر",
@@ -7267,8 +7399,8 @@
   },
   {
    "name": "a",
-   "books": 197,
-   "bytes": 217672726,
+   "books": 201,
+   "bytes": 218637815,
    "files": [
     {
      "title": "ع",
@@ -8049,6 +8181,54 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part5",
      "path": "a/akhbar-lhfz-alqran-13555.txt"
+    },
+    {
+     "title": "الأعمال الشعرية الكاملة عبد الرزاق عبد الواحد 2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 121924,
+     "bytes": 208617,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aamal-alsharya-alkamla-abd-alrzaq-abd-alwahd-2-36965.txt"
+    },
+    {
+     "title": "الأعمال الشعرية الكاملة عبد الرزاق عبد الواحد 3",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 168854,
+     "bytes": 287327,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aamal-alsharya-alkamla-abd-alrzaq-abd-alwahd-3-36966.txt"
+    },
+    {
+     "title": "الأعمال الشعرية الكاملة عبد الرزاق عبد الواحد",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 201443,
+     "bytes": 346844,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aamal-alsharya-alkamla-abd-alrzaq-abd-alwahd-38256.txt"
+    },
+    {
+     "title": "الأعمال الشعرية الكاملة علي جعفر العلاق",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 72390,
+     "bytes": 122301,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "a/al-aamal-alsharya-alkamla-aly-jafr-alalaq-39557.txt"
     },
     {
      "title": "الاعتقادات في دين الإمامية",
@@ -9928,8 +10108,8 @@
   },
   {
    "name": "d",
-   "books": 30,
-   "bytes": 17134310,
+   "books": 36,
+   "bytes": 19040516,
    "files": [
     {
      "title": "الدعاء لابن فضيل",
@@ -10290,6 +10470,78 @@
      "section": "علوم السنة النبوية",
      "collection": "islamic-delta-part1",
      "path": "d/dstwr-maalm-alhkm-20509.txt"
+    },
+    {
+     "title": "ديوان اليازجي وهي النبذة الثالثية المسماة ثالث القمرين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 104826,
+     "bytes": 161875,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-alyazjy-why-alnbdha-althalthya-almsmaa-thalth-alqmryn-39559.txt"
+    },
+    {
+     "title": "ديوان عز الدين المعاصرة 2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 231430,
+     "bytes": 389036,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-az-aldyn-almaasra-2-36968.txt"
+    },
+    {
+     "title": "ديوان عز الدين المناصرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 229709,
+     "bytes": 389240,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-az-aldyn-almnasra-34434.txt"
+    },
+    {
+     "title": "ديوان عز الدين المناصرة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 255616,
+     "bytes": 427974,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-az-aldyn-almnasra-36969.txt"
+    },
+    {
+     "title": "ديوان إبراهيم ناجي، دار العودة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 222767,
+     "bytes": 386876,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-ibrahym-najy-dar-alawda-35582.txt"
+    },
+    {
+     "title": "ديوان روضة العرفان أبو الهدى الصيادي الرفاعي الحسيني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 87032,
+     "bytes": 151205,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "d/dywan-rwda-alarfan-abw-alhda-alsyady-alrfaay-alhsyny-39558.txt"
     }
    ]
   },
@@ -11288,8 +11540,8 @@
   },
   {
    "name": "h",
-   "books": 74,
-   "bytes": 84164999,
+   "books": 75,
+   "bytes": 85299895,
    "files": [
     {
      "title": "الحادي و الخمسون من أمالي",
@@ -11362,6 +11614,18 @@
      "section": "علوم السنة النبوية",
      "collection": "islamic-delta-part1",
      "path": "h/al-hdaya-alkbra-20473.txt"
+    },
+    {
+     "title": "الحديث الشريف وتحديات العصر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 638576,
+     "bytes": 1134896,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "h/al-hdyth-alshryf-wthdyat-alasr-34414.txt"
     },
     {
      "title": "al Ḥiṭṭah fī dhikr al ṣiḥāḥ al sittah",
@@ -15053,8 +15317,8 @@
   },
   {
    "name": "k",
-   "books": 122,
-   "bytes": 105808044,
+   "books": 124,
+   "bytes": 108916753,
    "files": [
     {
      "title": "الكافئة",
@@ -16293,6 +16557,18 @@
      "path": "k/ktab-bhar-alanwar-08149.txt"
     },
     {
+     "title": "كتاب فردوس الأخبار بمأثور الخطاب المخرج على كتاب الشهاب تأليف الحافظ الديلمي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 732017,
+     "bytes": 1251304,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-frdws-alakhbar-bmathwr-alkhtab-almkhrj-ala-ktab-alshhab-35383.txt"
+    },
+    {
      "title": "كتاب في علم الحديث للداني كتاب في علم الحديث للداني",
      "author": "أبو عمرو الداني (ت 444هـ)",
      "year": "",
@@ -16375,6 +16651,18 @@
      "section": "علوم السنة النبوية",
      "collection": "archive-ar-pd-part1",
      "path": "k/ktab-msbah-alzlam-wbhja-alanam-fa-shrh-nyl-almram-mn-a-alana-08158.txt"
+    },
+    {
+     "title": "كتاب مشكات المصابيح مع الحاشية الشريفية عليه",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1054901,
+     "bytes": 1857405,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "k/ktab-mshkat-almsabyh-ma-alhashya-alshryfya-alyh-34611.txt"
     },
     {
      "title": "كتاب مسند حبر الامة وامام الائمة الامام ابى عبد الل لشافعى",
@@ -16699,8 +16987,8 @@
   },
   {
    "name": "m",
-   "books": 291,
-   "bytes": 271346262,
+   "books": 306,
+   "bytes": 281484065,
    "files": [
     {
      "title": "المعجم معجم أبي يعلى",
@@ -16773,6 +17061,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part2",
      "path": "m/al-mghny-an-hml-alasfar-11601.txt"
+    },
+    {
+     "title": "المحاضرة 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 22745,
+     "bytes": 39651,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mhadra-01-34382.txt"
     },
     {
      "title": "المحاسن",
@@ -16967,6 +17267,18 @@
      "path": "m/al-mjls-althany-mn-imla-aby-talb-alktany-wmn-hdyth-aby-salh-13671.txt"
     },
     {
+     "title": "المجموعة الكاملة ديوان حسين عرب الجزء الثاني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 109658,
+     "bytes": 186320,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mjmwaa-alkamla-dywan-hsyn-arb-aljz-althany-34433.txt"
+    },
+    {
      "title": "المجتبى من السنن السنن الصغرى للنسائي",
      "author": "أبو عبد الرحمن أحمد بن شعيب بن علي الخراساني، النسائي المتوفى هـ",
      "year": "",
@@ -17001,6 +17313,18 @@
      "section": "علوم السنة النبوية",
      "collection": "islamic-delta-part1",
      "path": "m/al-mjtna-mn-daa-almjtba-20459.txt"
+    },
+    {
+     "title": "المختار من شعر عبدالوهاب البياتي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 51742,
+     "bytes": 89583,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mkhtar-mn-shar-abdalwhab-albyaty-35581.txt"
     },
     {
      "title": "المختصر من تاريخ ابن الدبيثي",
@@ -17061,6 +17385,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part5",
      "path": "m/al-mntkhb-mn-ktab-alsyaq-ltarykh-nysabwr-13682.txt"
+    },
+    {
+     "title": "المنتقى من أخبار المصطفى لابن تيميية",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1086979,
+     "bytes": 1885876,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mntqa-mn-akhbar-almstfa-labn-tymyya-36766.txt"
     },
     {
      "title": "المنتقى من حديث النجاد عن شيوخه - مخطوط المنتقى من حديث النجاد عن شيوخه - مخطوط",
@@ -17351,6 +17687,18 @@
      "path": "m/al-mustadrak-al-al-aayn-21385.txt"
     },
     {
+     "title": "المواهب اللطيفة شرح مسند الإمام أبي حنيفة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 603890,
+     "bytes": 1060061,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/al-mwahb-alltyfa-shrh-msnd-alimam-aby-hnyfa-34411.txt"
+    },
+    {
      "title": "المواقف",
      "author": "الإيجي",
      "year": "",
@@ -17469,6 +17817,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part2",
      "path": "m/maalm-aldyn-fy-fqh-al-yasyn-aljz1-11768.txt"
+    },
+    {
+     "title": "معالم السنة النبوية صالح بن أحمد الشامي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 563849,
+     "bytes": 970234,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/maalm-alsna-alnbwya-salh-bn-ahmd-alshamy-38073.txt"
     },
     {
      "title": "معالم السنن، وهو شرح سنن أبي داود",
@@ -17951,6 +18311,30 @@
      "path": "m/mjals-mn-amaly-aby-alhsn-alqzwyny-rwaya-aldynwry-mkhtwt-mjal-13809.txt"
     },
     {
+     "title": "مجلة أمل- العدد2",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 294318,
+     "bytes": 519768,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-aml-aladd2-36776.txt"
+    },
+    {
+     "title": "مجلة مصر الحديثة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 94276,
+     "bytes": 160337,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-msr-alhdytha-39609.txt"
+    },
+    {
      "title": "مجلة مصر الحديثة المصورة 25 أكتوبر 1927",
      "author": "",
      "year": "1927",
@@ -17973,6 +18357,18 @@
      "section": "علوم السنة النبوية",
      "collection": "archive-ar-pd-part1",
      "path": "m/mjla-msr-alhdytha-almswra-nwfmbr-1927-08168.txt"
+    },
+    {
+     "title": "‎⁨مجلة قافلة الزيت العدد 07 المجلد 07 سنة 1960⁩",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 123410,
+     "bytes": 216472,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjla-qafla-alzyt-aladd-07-almjld-07-sna-1960-40703.txt"
     },
     {
      "title": "مجلس ابن فاخر الأصبهاني مجموع فيه عشرة أجزاء حديثة",
@@ -18155,6 +18551,18 @@
      "path": "m/mjma-bhar-alanwar-08170.txt"
     },
     {
+     "title": "مجمل اعتقاد أهل السنة والأثر",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 8075,
+     "bytes": 14018,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mjml-aatqad-ahl-alsna-walathr-39648.txt"
+    },
+    {
      "title": "مكانة الإمام أبي حنيفة في الحديث",
      "author": "الشيخ محمد عبد الرشيد النعماني",
      "year": "1409",
@@ -18201,6 +18609,30 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part5",
      "path": "m/mkhtsr-alsarm-almslwl-labn-tymya-albaly-t-alamran-t-aalm-alf-13821.txt"
+    },
+    {
+     "title": "مختصر الترمذي الطوفي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 583509,
+     "bytes": 974494,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mkhtsr-altrmdhy-altwfy-34412.txt"
+    },
+    {
+     "title": "مختصر الترمذي للإمام نجم الدين الطوفي",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 630589,
+     "bytes": 1066752,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mkhtsr-altrmdhy-llimam-njm-aldyn-altwfy-35448.txt"
     },
     {
      "title": "مختصر في علوم الحديث",
@@ -18285,6 +18717,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part5",
      "path": "m/mkhtsr-zwad-msnd-albzar-ala-alktb-alsta-wmsnd-ahmd-mkhtsr-zw-13822.txt"
+    },
+    {
+     "title": "مكتسبات مهمة جدا للعلوم الطبيعية للسنة 04 متوسط",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 23965,
+     "bytes": 40182,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mktsbat-mhma-jda-llalwm-altbyaya-llsna-04-mtwst-35468.txt"
     },
     {
      "title": "ملقى السبيل فى مذهب النشوء والارتقاء واثره فى ال الحديث",
@@ -19607,6 +20051,18 @@
      "path": "m/mshahyr-alma-alamsar-11764.txt"
     },
     {
+     "title": "مشكاة المصابيح للمحدث الخطيب التبريزي مع حاشية السيد الشريف الجرجاني",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 795540,
+     "bytes": 1390653,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mshkaa-almsabyh-llmhdth-alkhtyb-altbryzy-ma-hashya-alsyd-als-34413.txt"
+    },
+    {
      "title": "مشيخة",
      "author": "ابن الجوزي (ت 597هـ)",
      "year": "",
@@ -20193,13 +20649,25 @@
      "section": "علوم السنة النبوية",
      "collection": "أجزاء المكتبة 16-19",
      "path": "m/mwshtba-29130.txt"
+    },
+    {
+     "title": "موطأ الإمام مالك",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 898440,
+     "bytes": 1523402,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "m/mwta-alimam-malk-35381.txt"
     }
    ]
   },
   {
    "name": "n",
-   "books": 39,
-   "bytes": 46335096,
+   "books": 40,
+   "bytes": 47476016,
    "files": [
     {
      "title": "النهر الماد",
@@ -20368,6 +20836,18 @@
      "section": "علوم السنة النبوية",
      "collection": "arabic-library-part14",
      "path": "n/n-2-73j-tfn-lqf-alah-tan-1-18710.txt"
+    },
+    {
+     "title": "ندوة الحديث الشريف وتحديات العصر التي أقيمت فيي دبي (1426)",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 647803,
+     "bytes": 1140920,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "n/ndwa-alhdyth-alshryf-wthdyat-alasr-alty-aqymt-fyy-dby-1426-34607.txt"
     },
     {
      "title": "نهاية الوصول إلى علم الأصول‏ - الجزء1",
@@ -20747,8 +21227,8 @@
   },
   {
    "name": "q",
-   "books": 11,
-   "bytes": 2842368,
+   "books": 12,
+   "bytes": 3192163,
    "files": [
     {
      "title": "القاسم بن سلام الهروي أبو عبيد",
@@ -20857,6 +21337,18 @@
      "section": "علوم السنة النبوية",
      "collection": "islamic-delta-part1",
      "path": "q/qrb-alasnad-20560.txt"
+    },
+    {
+     "title": "قصائد لا تموت مختارات و دراسات، محمد إبراهيم أبو سنة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 196692,
+     "bytes": 349795,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "q/qsad-la-tmwt-mkhtarat-w-drasat-mhmd-ibrahym-abw-sna-36967.txt"
     },
     {
      "title": "قصيدة عبد الله الأشعث",
@@ -21349,8 +21841,8 @@
   },
   {
    "name": "s",
-   "books": 117,
-   "bytes": 201493557,
+   "books": 124,
+   "bytes": 213570992,
    "files": [
     {
      "title": "السعاية فى كشف ما فى شرح االوقاية",
@@ -21941,6 +22433,18 @@
      "path": "s/shhab-aldyn-aby-mhmd-abd-alrhmn-bn-ismaayl-alshafay-almarwf-20529.txt"
     },
     {
+     "title": "شجر الكلام غمحمد إبراهيم أبو سنة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 11978,
+     "bytes": 20009,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shjr-alklam-ghmhmd-ibrahym-abw-sna-35583.txt"
+    },
+    {
      "title": "شمائل النبوة شمائل النبوة شمائل النبوة للقفال",
      "author": "الشاشي (ت 507هـ)",
      "year": "",
@@ -22469,6 +22973,18 @@
      "path": "s/shyh-abn-hban-01606.txt"
     },
     {
+     "title": "صحيح ابن حبان",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 683888,
+     "bytes": 1189254,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shyh-abn-hban-39337.txt"
+    },
+    {
      "title": "صحيح ابن حبان - محققا الإحسان في تقريب صحيح ابن حبان",
      "author": "ابن حبان (ت 739هـ)",
      "year": "",
@@ -22479,6 +22995,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part5",
      "path": "s/shyh-abn-hban-mhqqa-alihsan-fy-tqryb-shyh-abn-hban-13771.txt"
+    },
+    {
+     "title": "صحيح البخاري",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 4894987,
+     "bytes": 8626525,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shyh-albkhary-35385.txt"
     },
     {
      "title": "صحيح البخاري الجامع الصحيح المختصر",
@@ -22505,6 +23033,18 @@
      "path": "s/shyh-albrqany-aljz-alawl-mn-altkhryj-lshyh-alhdyth-an-alshyw-13548.txt"
     },
     {
+     "title": "صحيح الإمام مسلم ـ طبعة تركيا",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 249403,
+     "bytes": 417671,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shyh-alimam-mslm-tbaa-trkya-35382.txt"
+    },
+    {
      "title": "صحيح النسائى",
      "author": "النسائي، أحمد بن علي",
      "year": "1871",
@@ -22515,6 +23055,18 @@
      "section": "علوم السنة النبوية",
      "collection": "archive-ar-pd-part1",
      "path": "s/shyh-alnsaa-08117.txt"
+    },
+    {
+     "title": "صحيح فقه السنة مع تعليقات للألباني وابن باز والعثيمين",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 1031737,
+     "bytes": 1769285,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/shyh-fqh-alsna-ma-talyqat-llalbany-wabn-baz-walathymyn-34630.txt"
     },
     {
      "title": "صحيح مسلم بشرح النووي شرح النووي على صحيح مسلم",
@@ -22623,6 +23175,18 @@
      "section": "علوم السنة النبوية",
      "collection": "islamic-delta-part1",
      "path": "s/slyman-bn-ahmd-bn-aywb-altbrany-abw-alqasm-20523.txt"
+    },
+    {
+     "title": "سنة الرسول صلى الله عليه وسلم في التحنك والذؤابة في العمامة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 2633,
+     "bytes": 4660,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/sna-alrswl-sla-allh-alyh-wslm-fy-althnk-waldhaba-fy-alamama-35662.txt"
     },
     {
      "title": "سنن",
@@ -22755,13 +23319,25 @@
      "section": "علوم السنة النبوية",
      "collection": "library-part1",
      "path": "s/sunan-ad-daarimee-al-musnadu-l-jaami-21039.txt"
+    },
+    {
+     "title": "صوت من الله شعر محمود حسن إسماعيل",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 29885,
+     "bytes": 50031,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "s/swt-mn-allh-shar-mhmwd-hsn-ismaayl-35584.txt"
     }
    ]
   },
   {
    "name": "t",
-   "books": 99,
-   "bytes": 202587566,
+   "books": 101,
+   "bytes": 204820160,
    "files": [
     {
      "title": "التعجب",
@@ -22810,6 +23386,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part2",
      "path": "t/al-talyqa-ala-alfwad-alrdwya-11541.txt"
+    },
+    {
+     "title": "الطبقات الكبرى أو الطبقات الكبير لمحمد بن سعد كاتب الواقدي طبع دار صادر مع الفها",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 679287,
+     "bytes": 1179217,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/al-tbqat-alkbra-aw-altbqat-alkbyr-lmhmd-bn-sad-katb-alwaqdy-36955.txt"
     },
     {
      "title": "التبيان الجامع لعلوم القرآن",
@@ -23640,6 +24228,18 @@
      "path": "t/tlkhys-alhbyr-tlkhys-alhbyr-fy-ahadyth-alrafay-alkbyr-11639.txt"
     },
     {
+     "title": "تمام المنة في فقه الكتاب وصحيح السنة",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 616109,
+     "bytes": 1053377,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "t/tmam-almna-fy-fqh-alktab-wshyh-alsna-38302.txt"
+    },
+    {
      "title": "تنقيح تحقيق أحاديث التعليق",
      "author": "ابن عبد الهادي (ت 744هـ)",
      "year": "",
@@ -23986,8 +24586,8 @@
   },
   {
    "name": "w",
-   "books": 15,
-   "bytes": 77344808,
+   "books": 16,
+   "bytes": 77383193,
    "files": [
     {
      "title": "الواعد الكشفية الموضحة لمماني الصفات الالهية",
@@ -24060,6 +24660,18 @@
      "section": "علوم السنة النبوية",
      "collection": "openiti-rest-part5",
      "path": "w/al-wsya-aljamaa-lkhyr-aldnya-walakhra-alwsya-alsghra-alwsya-13687.txt"
+    },
+    {
+     "title": "الوصيّة بالتوحيد والسنّة 01",
+     "author": null,
+     "year": null,
+     "source": null,
+     "quality": null,
+     "chars": 21993,
+     "bytes": 38385,
+     "section": "hadith",
+     "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
+     "path": "w/al-wsya-baltwhyd-walsna-01-34498.txt"
     },
     {
      "title": "ی و 0",
